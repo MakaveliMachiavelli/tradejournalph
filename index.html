@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TradeJournalPH — PSE Trading Journal &amp; Dividend Tracker (₱149 one-time)</title>
+<meta name="description" content="Excel/Google Sheets trading journal para sa PSE investors: buy/sell log na may automatic realized P&L, average cost, portfolio at dividend tracking na may 10% tax. ₱149 one-time — hindi subscription. Libreng demo.">
+<link rel="canonical" href="https://makavelimachiavelli.github.io/tradejournalph/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23065f46'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'%3E%F0%9F%93%88%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Product","name":"TradeJournalPH — PSE Trading Journal & Dividend Tracker",
+"description":"PSE trading journal + dividend tracker workbook: auto realized P&L, average cost, 10% dividend tax, dashboard + win rate.",
+"offers":{"@type":"Offer","price":"149","priceCurrency":"PHP"}}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="brand">Trade<span>Journal</span>PH</div>
+  <nav>
+    <a href="#loob">Ano'ng nasa loob</a>
+    <button id="proBtn" class="btn-link">Kunin — ₱149</button>
+  </nav>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Magkita talaga ba sa stocks?<br><span class="hl">Ang journal ang alam.</span></h1>
+    <p class="sub"><strong>TradeJournalPH</strong> ang talaarawan ng PSE portfolio mo: bawat buy/sell ay <strong>kusang-compute ng realized P&L</strong> gamit ang average cost mo, may <strong>dividend tracker na may 10% tax</strong>, at isang DASHBOARD na sumasagot sa tanong na "kumita ba talaga ako?" — sa Excel o Google Sheets. Libreng demo sa baba.</p>
+    <div class="hero-chips">
+      <span>✓ Auto realized P&L</span>
+      <span>✓ Average cost per ticker</span>
+      <span>✓ Dividends may 10% tax</span>
+      <span>✓ ₱149 one-time</span>
+    </div>
+  </section>
+
+  <section class="panel preview-panel">
+    <h2>Dashboard mo agad:</h2>
+    <div class="dash-mock">
+      <div class="dm-card"><div class="dm-label">TOTAL INVESTED</div><div class="dm-val">₱6,015</div></div>
+      <div class="dm-card"><div class="dm-label">MARKET VALUE</div><div class="dm-val">₱6,900</div></div>
+      <div class="dm-card warn"><div class="dm-label">UNREALIZED P&L</div><div class="dm-val">₱885</div></div>
+      <div class="dm-card ok"><div class="dm-label">REALIZED P&L</div><div class="dm-val">₱562</div></div>
+      <div class="dm-card ok"><div class="dm-label">DIVIDENDS NET</div><div class="dm-val">₱90</div></div>
+      <div class="dm-card"><div class="dm-label">WIN RATE</div><div class="dm-val">100%</div></div>
+    </div>
+    <p class="hint">I-log lang ang trades — lahat dito, kusang-compute.</p>
+  </section>
+
+  <section class="marketing" id="loob">
+    <h2>Ano ang nasa loob</h2>
+    <div class="cards">
+      <div class="card"><h3>📒 TRADES</h3><p>Buy/sell log. Ang bawat <strong>SELL ay kusang-compute ng realized P&L</strong> (presyo − average cost × qty − fees). Pula't berde agad ang kita o talo.</p></div>
+      <div class="card"><h3>💼 PORTFOLIO</h3><p>Per-ticker: bought qty, <strong>average cost kasama ang fees</strong>, hawak na shares, market value, at unrealized P&L. I-update lang ang market price.</p></div>
+      <div class="card"><h3>💸 DIVIDENDS</h3><p>Cash dividends per ex-date: gross, <strong>kusang 10% withholding tax</strong>, net. Ang tunay na kita ng dividend investor, hindi yung headline figure.</p></div>
+      <div class="card"><h3>📊 DASHBOARD</h3><p>Invested, market value, realized + unrealized + dividends = <strong>total return</strong>, at win rate ng sells. Ang numero na hindi tinatago ng feelings.</p></div>
+    </div>
+
+    <div class="cta-box">
+      <h2>Demo muna, o full version na?</h2>
+      <p class="once">Libre ang demo (limited rows). Full: 250 rows + free updates.</p>
+      <div class="cta-row">
+        <a class="btn big alt" href="TradeJournalPH-Demo.xlsx" download>⬇️ Libreng DEMO (xlsx)</a>
+        <button id="proBtn2" class="btn big primary">🛒 Full version — ₱149</button>
+      </div>
+    </div>
+
+    <h2>Mga tanong</h2>
+    <div class="faq-item"><h3>Gumagana ba sa Google Sheets?</h3><p>Oo — upload sa Drive, open with Google Sheets. Lahat ng formulas at dropdowns gumagana.</p></div>
+    <div class="faq-item"><h3>Paano ang fees ng broker?</h3><p>May fees column kada trade (buy ~0.25%, sell ~0.60% sa PSE defaults) — kasama sa average cost at P&L computation, kaya REAL ang kita na nakikita mo.</p></div>
+    <div class="faq-item"><h3>Subscribed ba ako?</h3><p>Hindi. ₱149 one-time, sa'yo habambuhay ang file.</p></div>
+    <div class="faq-item"><h3>Ito ba ay financial advice?</h3><p>Hindi — tracker ito, hindi recommendation. Ang ginagawa lang nito: accurate na tala ng sarili mong desisyon.</p></div>
+  </section>
+
+  <section class="cross-sell">
+    <p>💼 Freelancer ka rin? <a href="https://makavelimachiavelli.github.io/closer/">Closer — land the job, not just apply</a> · 🏪 May negosyo? <a href="https://makavelimachiavelli.github.io/negosyosheet/">NegosyoSheet</a> · <a href="https://makavelimachiavelli.github.io/">more zinvent tools</a></p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>TradeJournalPH — para sa PSE investors. Not financial advice; a journal of your own decisions. Built by <a href="https://makavelimachiavelli.github.io/">zinvent</a>.</p>
+</footer>
+
+<!-- PAY MODAL -->
+<div id="payModal" class="modal hidden">
+  <div class="modal-card">
+    <button class="modal-x" id="payClose">✕</button>
+    <h2>Kunin ang Full Version</h2>
+    <p class="price">₱149 <span>one-time · habambuhay na sa'yo</span></p>
+    <div class="qr-box">
+      <img src="gcash-qr.svg" alt="GCash QR (replace with merchant QR)" width="180" height="180">
+      <ol class="pay-steps">
+        <li>Scan ang GCash QR, magpadala ng <strong>₱149</strong>.</li>
+        <li>I-enter ang unlock code.</li>
+        <li>Download agad!</li>
+      </ol>
+    </div>
+    <div class="code-row">
+      <input id="codeInput" placeholder="Enter unlock code">
+      <button id="codeBtn" class="btn primary">Unlock</button>
+    </div>
+    <p class="code-msg" id="codeMsg"></p>
+    <div id="dlBox" class="dl-box hidden">
+      <a id="dlLink" class="btn primary big" href="#">⬇️ I-download ang TradeJournalPH (full)</a>
+      <p class="hint">I-save agad — para sa'yo ito.</p>
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
