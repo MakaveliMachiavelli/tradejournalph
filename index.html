@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>TradeJournalPH — PSE Trading Journal &amp; Dividend Tracker (₱149 one-time)</title>
+<link rel="manifest" href="manifest.json">
 <meta name="description" content="Excel/Google Sheets trading journal para sa PSE investors: buy/sell log na may automatic realized P&L, average cost, portfolio at dividend tracking na may 10% tax. ₱149 one-time — hindi subscription. Libreng demo.">
 <meta property="og:title" content="TradeJournalPH — PSE Trading Journal">
 <meta property="og:description" content="Free PSE trading journal + dividend tracker: auto realized P&L, avg cost, 10% dividend tax, win rate dashboard. ₱149 full version.">
@@ -150,5 +151,11 @@
 </div>
 
 <script src="app.js"></script>
+
+<script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('./sw.js').catch(() => {});
+}
+</script>
 </body>
 </html>
