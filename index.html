@@ -1,34 +1,126 @@
 <!DOCTYPE html>
-<html data-theme="tradejournalph" lang="tl">
+<html data-theme="tradejournalph" lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>TradeJournalPH — PSE Trading Journal &amp; Dividend Tracker (₱149 one-time)</title>
-<meta name="description" content="Excel/Google Sheets trading journal para sa PSE investors: buy/sell log na may automatic realized P&L, average cost, portfolio at dividend tracking na may 10% tax. ₱149 one-time — hindi subscription. Libreng demo.">
-<link rel="canonical" href="https://makavelimachiavelli.github.io/tradejournalph/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23065f46'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'%3E%F0%9F%93%88%3C/text%3E%3C/svg%3E">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TradeJournalPH — Philippine Stock Trading Journal</title>
+  <meta name="description" content="Track PSE trades with auto-computed realized P&L, unrealized gains, dividends, and win rate. Excel-based. Free, no cloud.">
+  <link rel="canonical" href="https://makavelimachiavelli.github.io/tradejournalph/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230d1b2a'/%3E%3Ctext x='32' y='44' font-size='32' text-anchor='middle' fill='%23f59e0b' font-family='Georgia' font-weight='bold'%3E📈%3C/text%3E%3C/svg%3E">
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <!-- Zinvent Design System -->
   <link rel="stylesheet" href="https://makavelimachiavelli.github.io/zinvent-design-system/tokens.css">
-    <link rel="stylesheet" href="https://makavelimachiavelli.github.io/zinvent-design-system/components/base.css">
-  <!-- Zinvent Analytics (privacy-first, no cookies) -->
-  <script src="https://makavelimachiavelli.github.io/zinvent-design-system/components/analytics.js"></script>
-  <!-- Zinvent Payments (GCash + LemonSqueeasy, affiliate, email capture) -->
-  <script src="https://makavelimachiavelli.github.io/zinvent-design-system/components/payments.js"></script>
-<link rel="stylesheet" <link rel="stylesheet" href="https://makavelimachiavelli.github.io/zinvent-design-system/tokens.css">
-    <link rel="stylesheet" href="https://makavelimachiavelli.github.io/zinvent-design-system/components/base.css">
+  <link rel="stylesheet" href="https://makavelimachiavelli.github.io/zinvent-design-system/components/base.css">
   <!-- Zinvent Analytics (privacy-first, no cookies) -->
   <script src="https://makavelimachiavelli.github.io/zinvent-design-system/components/analytics.js"></script>
   <!-- Zinvent Payments (GCash + LemonSqueezy, affiliate, email capture) -->
   <script src="https://makavelimachiavelli.github.io/zinvent-design-system/components/payments.js"></script>
-    <link rel="stylesheet" href="style.css">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Product","name":"TradeJournalPH — PSE Trading Journal & Dividend Tracker",
-"description":"PSE trading journal + dividend tracker workbook: auto realized P&L, average cost, 10% dividend tax, dashboard + win rate.",
-"offers":{"@type":"Offer","price":"149","priceCurrency":"PHP"}}
-</script>
+  <!-- Product Styles -->
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebApplication","name":"TradeJournalPH","applicationCategory":"FinanceApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"PHP"},"description":"Philippine stock trading journal with P&L tracking."}
+  </script>
 </head>
 <body>
-  <a href="#main" class="skip-link">Skip to main content</a>>
+  <a href="#main" class="skip-link">Skip to main content</a>
+  <header class="z-header" role="banner">
+    <div class="z-header-inner">
+      <div class="z-brand"><span class="z-brand-mark">📈</span><span class="z-brand-name">TradeJournalPH</span></div>
+      <nav class="z-nav" role="navigation" aria-label="Main navigation">
+        <a href="#download">Download</a>
+        <a href="#features">Sheets</a>
+        <a href="#pro">PRO</a>
+        <a href="https://makavelimachiavelli.github.io/zinvent-hub/" class="z-btn z-btn-ghost z-btn-sm">All Tools</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" role="main">
+    <section class="z-hero z-reveal">
+      <span class="z-hero-eyebrow">PSE Trading Journal</span>
+      <h1>Track every trade. Know your edge.</h1>
+      <p>Excel-based journal with auto-computed realized P&L, average cost basis, unrealized gains, dividends, and win rate. 100% local, no cloud.</p>
+      <div class="z-hero-cta">
+        <a href="#download" class="z-btn z-btn-primary z-btn-lg">Download Free</a>
+        <a href="#features" class="z-btn z-btn-ghost z-btn-lg">Sheet Structure</a>
+      </div>
+      <div class="z-pills">
+        <span class="z-pill">Realized P&L</span>
+        <span class="z-pill">Avg Cost Basis</span>
+        <span class="z-pill">Dividends</span>
+        <span class="z-pill">Win Rate</span>
+      </div>
+    </section>
+
+    <section id="download" class="z-section z-reveal">
+      <div class="z-wrap" style="text-align:center;">
+        <h2>Get the Excel file</h2>
+        <p style="max-width:600px;margin:0 auto var(--z-s5);color:var(--p-muted);">Download the .xlsx, open in Excel/Google Sheets/LibreOffice. All formulas work offline.</p>
+        <a href="dist/TradeJournalPH.xlsx" class="z-btn z-btn-primary z-btn-lg" download>Download TradeJournalPH.xlsx</a>
+        <p style="margin-top:var(--z-s3);font-size:14px;color:var(--p-muted);">Also available: <a href="dist/TradeJournalPH-Demo.xlsx" download>Demo with sample data</a></p>
+      </div>
+    </section>
+
+    <section id="features" class="z-section z-reveal">
+      <div class="z-wrap">
+        <h2>Five integrated sheets</h2>
+        <div class="z-card-grid z-grid-3">
+          <article class="z-card">
+            <h3>DASHBOARD</h3>
+            <p>Total return, win rate, open positions, dividend income — single view.</p>
+          </article>
+          <article class="z-card">
+            <h3>TRADES</h3>
+            <p>Date, ticker, side, qty, price, fees. Auto-computes realized P&L per trade.</p>
+          </article>
+          <article class="z-card">
+            <h3>PORTFOLIO</h3>
+            <p>Live positions: avg cost, holding qty, invested, market value, unrealized P&L.</p>
+          </article>
+          <article class="z-card">
+            <h3>DIVIDENDS</h3>
+            <p>Ex-date, ticker, ₱/share, qty held. Gross, tax (10%), net auto-computed.</p>
+          </article>
+          <article class="z-card">
+            <h3>README</h3>
+            <p>Instructions, formula legend, and demo watermark for verification.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="pro" class="z-section z-reveal">
+      <div class="z-wrap" style="text-align:center;">
+        <h2>Unlock PRO — ₱299 one-time</h2>
+        <p style="max-width:600px;margin:0 auto var(--z-s5);color:var(--p-muted);">Multi-portfolio, tax-lot tracking (FIFO/LIFO), BIR 1707 capital gains report, and dividend calendar.</p>
+        <div class="z-qr" role="region" aria-label="GCash payment">
+          <img src="qr-gcash.svg" alt="GCash QR for TradeJournalPH PRO" loading="lazy">
+          <ol class="z-qr-steps">
+            <li><b>Scan QR</b> with GCash app</li>
+            <li><b>Pay ₱299</b> (one-time, no subscription)</li>
+            <li><b>Enter unlock code</b> received via SMS/email</li>
+          </ol>
+        </div>
+        <div class="z-code-row">
+          <input type="text" class="z-input" id="proCode" placeholder="Enter unlock code" style="flex:1;text-transform:uppercase;">
+          <button class="z-btn z-btn-accent" id="btnUnlock">Unlock PRO</button>
+        </div>
+        <p id="codeMsg" class="z-code-msg" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="z-section-sm z-reveal">
+      <div class="z-wrap" style="text-align:center;">
+        <p style="color:var(--p-muted);">For PSE retail traders · <a href="https://makavelimachiavelli.github.io/zinvent-hub/">Zinvent</a></p>
+      </div>
+    </section>
+  
+  <section id="z-app" class="z-section" hidden>
+    <div class="z-wrap" id="z-app-root">
+
+  >
 <header class="site-header">
   <div class="brand">Trade<span>Journal</span>PH</div>
   <nav>
@@ -122,6 +214,35 @@
   </div>
 </div>
 
-<script src="app.js"></script>
+
+
+    </div>
+  </section>
+</main>
+  <footer class="z-footer" role="contentinfo">
+    <div class="z-wrap">
+      <p>&copy; 2025 TradeJournalPH · <a href="https://makavelimachiavelli.github.io/zinvent-hub/privacy.html">Privacy</a> · <a href="https://makavelimachiavelli.github.io/zinvent-hub/terms.html">Terms</a></p>
+      <div class="z-footer-links">
+        <a href="https://github.com/MakaveliMachiavelli/tradejournalph">GitHub</a>
+        <a href="mailto:support@zinvent.ph">Support</a>
+        <a href="https://makavelimachiavelli.github.io/zinvent-hub/">All Zinvent Tools</a>
+      </div>
+    </div>
+  </footer>
+  <script src="app.js"></script>
+
+<script>
+(function(){
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('[data-action]');
+    if(!btn) return;
+    var act = btn.getAttribute('data-action');
+    if(act && act.indexOf('new-')===0 || act==='start'){
+      var app = document.getElementById('z-app');
+      if(app){ app.hidden = false; app.scrollIntoView({behavior:'smooth'}); }
+    }
+  });
+})();
+</script>
 </body>
 </html>
