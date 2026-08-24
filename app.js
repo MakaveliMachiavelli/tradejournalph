@@ -1,6 +1,6 @@
 /* NegosyoSheet — unlock gate. OWNER: set codes + real full-file URL (see PAYMENTS.md). */
 'use strict';
-const PRO_CODES = ['TRADEJOURNAL-149', 'TJ-DEMO'];
+const PRO_CODES = ['TJP-PRO-149-21EA-8F28', 'TJP-PRO-149-DEMO-04AA-9698'];
 const FULL_URL = './full/TradeJournalPH.xlsx'; // set to release URL or keep path (see PAYMENTS.md)
 const LS_KEY = 'ns_pro';
 
